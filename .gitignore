@@ -1,0 +1,54 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Test executables
+test_*
+!test_*.c
+!test_*.h
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Documentation
+docs/html/
+docs/latex/
+*.log
+
+# Coverage files
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# Profiling files
+gmon.out
+*.prof
+
+# Backup files
+*.bak
+*.backup
